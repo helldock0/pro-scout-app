@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Fira_Sans, Fira_Code } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const firaSans = Fira_Sans({
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${firaSans.variable} ${firaCode.variable}`}>
       <body className="bg-surface text-fg antialiased min-h-screen font-sans">
         {children}
+        <Analytics />
       </body>
     </html>
   )
